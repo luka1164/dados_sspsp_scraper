@@ -1,0 +1,6 @@
+selenium
+pandas
+geopandas
+openpyxl
+unidecode
+jinja2
